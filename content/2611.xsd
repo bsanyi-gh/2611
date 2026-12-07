@@ -3,10 +3,10 @@
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:enm1="https://soap.api.nav.gov.hu/definitions/model/2.0/altalanos_iranyitoszam"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/2611/4.0.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/2611/5.0.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/2611/4.0.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/2611/5.0.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -286,75 +286,6 @@
          <enumeration value="151">
             <annotation>
                <documentation>151=Szociálpolitikai menetdíj-támogatás</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="215">
-            <annotation>
-               <documentation>215=Önellenőrzési pótlék</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="352">
-            <annotation>
-               <documentation>352=Egyedi támogatás</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="361">
-            <annotation>
-               <documentation>361=Szakmai ktgv. fejezeti alsz., Nemzeti agrártámogatások</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="378">
-            <annotation>
-               <documentation>378=Szakmai ktgv. fejezeti alsz., Kisforg. gyógysz. műk. tám.</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="379">
-            <annotation>
-               <documentation>379=Szakmai ktgv. fejezeti alsz., Kisforg. gyógysz. műk. tám.</documentation>
-            </annotation>
-         </enumeration>
-      </restriction>
-   </simpleType>
-   <simpleType name="Enum_2611_0E0001C0002AA">
-      <annotation>
-         <documentation>Enum értékek </documentation>
-      </annotation>
-      <restriction base="xs:string">
-         <enumeration value="151">
-            <annotation>
-               <documentation>151=Szociálpolitikai menetdíj-támogatás</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="215">
-            <annotation>
-               <documentation>215=Önellenőrzési pótlék</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="352">
-            <annotation>
-               <documentation>352=Egyedi támogatás</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="361">
-            <annotation>
-               <documentation>361=Szakmai ktgv. fejezeti alsz., Nemzeti agrártámogatások</documentation>
-            </annotation>
-         </enumeration>
-         <enumeration value="379">
-            <annotation>
-               <documentation>379=Szakmai ktgv. fejezeti alsz., Kisforg. gyógysz. műk. tám.</documentation>
-            </annotation>
-         </enumeration>
-      </restriction>
-   </simpleType>
-   <simpleType name="Enum_2611_0E0001C0003AA">
-      <annotation>
-         <documentation>Enum értékek </documentation>
-      </annotation>
-      <restriction base="xs:string">
-         <enumeration value="151">
-            <annotation>
-               <documentation>151=Fogyaszói árkiegészítés</documentation>
             </annotation>
          </enumeration>
          <enumeration value="215">

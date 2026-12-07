@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="2611" info="Bevallás az államháztartással szembeni egyes juttatások igényléséről" mainDocumentId="2611" major="4" minor="0" mukodesiMod="NORMAL" name="2611" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás az államháztartással szembeni egyes juttatások igényléséről" webName="2611" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="2611" info="Bevallás az államháztartással szembeni egyes juttatások igényléséről" mainDocumentId="2611" major="5" minor="0" mukodesiMod="NORMAL" name="2611" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás az államháztartással szembeni egyes juttatások igényléséről" webName="2611" webOnell="false">
     <Form id="2611" name="2611" webDefaultLength="4" webInfo="Bevallás az államháztartással szembeni egyes juttatások igényléséről" webName="2611">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -2259,7 +2259,7 @@
             <Layout type="GROUP" wId="FG58_G1">
                 <Layout type="INLINE" wId="FG58_G1_I1">
                     <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG58_G1_I1_IG1">
-                        <Field id="0E0001C0002AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A2" webLength="2" wId="FG58_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="8"/>
+                        <Field id="0E0001C0002AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A2" webLength="2" wId="FG58_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="7"/>
                     </Layout>
                     <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG58_G1_I1_IG2">
                         <Field id="0E0001C0002BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]B2" webLength="5" wId="FG58_G1_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="jogcímkód042" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="2611" maxLength="80" metaType="1" validation="true"/>
@@ -2279,7 +2279,7 @@
             <Layout type="GROUP" wId="FG59_G1">
                 <Layout type="INLINE" wId="FG59_G1_I1">
                     <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG59_G1_I1_IG1">
-                        <Field id="0E0001C0003AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A3" webLength="2" wId="FG59_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="9"/>
+                        <Field id="0E0001C0003AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A3" webLength="2" wId="FG59_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="7"/>
                     </Layout>
                     <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG59_G1_I1_IG2">
                         <Field id="0E0001C0003BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]B3" webLength="5" wId="FG59_G1_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="jogcímkód043" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="2611" maxLength="80" metaType="1" validation="true"/>
@@ -2299,7 +2299,7 @@
             <Layout type="GROUP" wId="FG60_G1">
                 <Layout type="INLINE" wId="FG60_G1_I1">
                     <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG60_G1_I1_IG1">
-                        <Field id="0E0001C0004AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A4" webLength="2" wId="FG60_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="8"/>
+                        <Field id="0E0001C0004AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A4" webLength="2" wId="FG60_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="7"/>
                     </Layout>
                     <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG60_G1_I1_IG2">
                         <Field id="0E0001C0004BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]B4" webLength="5" wId="FG60_G1_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="jogcímkód044" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="2611" maxLength="80" metaType="1" validation="true"/>
@@ -2319,7 +2319,7 @@
             <Layout type="GROUP" wId="FG61_G1">
                 <Layout type="INLINE" wId="FG61_G1_I1">
                     <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG61_G1_I1_IG1">
-                        <Field id="0E0001C0005AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A5" webLength="2" wId="FG61_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="8"/>
+                        <Field id="0E0001C0005AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A5" webLength="2" wId="FG61_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="7"/>
                     </Layout>
                     <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG61_G1_I1_IG2">
                         <Field id="0E0001C0005BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]B5" webLength="5" wId="FG61_G1_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="jogcímkód045" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="2611" maxLength="80" metaType="1" validation="true"/>
@@ -2339,7 +2339,7 @@
             <Layout type="GROUP" wId="FG62_G1">
                 <Layout type="INLINE" wId="FG62_G1_I1">
                     <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG62_G1_I1_IG1">
-                        <Field id="0E0001C0006AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A6" webLength="2" wId="FG62_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="8"/>
+                        <Field id="0E0001C0006AA" label="Adónem" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]A6" webLength="2" wId="FG62_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="3" mask="###" maxLength="3" metaType="1" validation="true" valuesListIndex="7"/>
                     </Layout>
                     <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG62_G1_I1_IG2">
                         <Field id="0E0001C0006BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[FAKT]B6" webLength="5" wId="FG62_G1_I1_IG2_F1" calculated="false" default="false" dynList="true" friendlyField="jogcímkód046" irids="8" matrixDelimiter="=" matrixFieldColNum="3" matrixFieldList="3,2" matrixId="2611" maxLength="80" metaType="1" validation="true"/>
@@ -3445,6 +3445,343 @@
             <Value>5236004403=917=NNGYK/ETGY/13804-1/2026=1=339. MORVAINÉ DR PAPP ESZTER</Value>
             <Value>5483531103=917=NNGYK/ETGY/14085-1/2026.=1=340. TOMPOS LILLA</Value>
             <Value>5842228903=674=NNGYK/ETGY/13932-1/2026=1=341. DR. NÉMETH SÁNDOR</Value>
+            <Value>1459908406=620=NNGYK/ETGY/20855-1/2026=1=2. BÁCSPHARMA KFT</Value>
+            <Value>2484375506=440=NNGYK/ETGY/20856-1/2026=1=3. OLGA PATIKA KFT.</Value>
+            <Value>2493472306=800=NNGYK/ETGY/20857-1/2026=1=4. CSANÁD PATIKA KFT</Value>
+            <Value>2215568906=620=NNGYK/ETGY/20858-1/2026=1=5. QUERCUS-PHARMA BT.</Value>
+            <Value>2049728006=440=NNGYK/ETGY/20859-1/2026=1=6. BÁCSBOKODI NÁRCISZ BT</Value>
+            <Value>2490594706=440=NNGYK/ETGY/20860-1/2026=1=7. SZÉKTÓI KÍGYÓ PATIKA KFT.</Value>
+            <Value>2650647206=440=NNGYK/ETGY/20861-1/2026=1=8. KÁRPÁTI ÉS TÁRSA  KFT.</Value>
+            <Value>2199837506=440=NNGYK/ETGY/20862-1/2026=1=9. ZARIANA BT</Value>
+            <Value>2049466506=550=NNGYK/ETGY/20863-1/2026=1=10. JULIANNA PATIKA BT.</Value>
+            <Value>2467989506=550=NNGYK/ETGY/20864-1/2026=1=11. TÖLTÉSI KAMILLA PATIKA KF</Value>
+            <Value>2466369406=550=NNGYK/ETGY/20865-1/2026=1=12. HÁRSFA PHARMA KFT.</Value>
+            <Value>4414002306=550=NNGYK/ETGY/20866-1/2026=1=13. ADY REINHARD SIEGFRIEDNÉ</Value>
+            <Value>2629697706=730=NNGYK/ETGY/20867-1/2026=1=14. PETŐ GYÓGYSZERTÁR KFT</Value>
+            <Value>2437898906=550=NNGYK/ETGY/20868-1/2026=1=15. SA-RA BODZA PATIKA KFT</Value>
+            <Value>1464594106=730=NNGYK/ETGY/20869-1/2026=1=16. OLGA FORTUNA PATIKA KFT.</Value>
+            <Value>2483569306=550=NNGYK/ETGY/20870-1/2026=1=17. GYÓGYSZERKINCS KFT.</Value>
+            <Value>5842228906=550=NNGYK/ETGY/20871-1/2026=1=18. DR. NÉMETH SÁNDOR</Value>
+            <Value>2898001806=550=NNGYK/ETGY/20872-1/2026=1=19. BÓCSA-MED KFT.</Value>
+            <Value>2045717406=550=NNGYK/ETGY/20873-1/2026=1=20. MEDICINÁLE BT.</Value>
+            <Value>2196310806=550=NNGYK/ETGY/20874-1/2026=1=21. SZENT LÉLEK PATIKA BT.</Value>
+            <Value>1493165706=550=NNGYK/ETGY/20875-1/2026=1=22. FÜLÖP-MED KFT.</Value>
+            <Value>2050877506=550=NNGYK/ETGY/20876-1/2026=1=23. G-KRISTÁLY PATIKA  BT</Value>
+            <Value>2482615206=660=NNGYK/ETGY/20877-1/2026=1=24. AURA PHARMA  KFT.</Value>
+            <Value>2050195006=660=NNGYK/ETGY/20878-1/2026=1=25. APOSTAGI GYÓGYSZERTÁR BT.</Value>
+            <Value>2409170706=660=NNGYK/ETGY/20879-1/2026=1=26. DR . SCHAUER PHARMA KFT.</Value>
+            <Value>2051139906=840=NNGYK/ETGY/20880-1/2026=1=27. FOKTÖI MÁLYVA PATIKA BT.</Value>
+            <Value>1368486406=660=NNGYK/ETGY/20881-1/2026=1=28. BASHIRI KFT.</Value>
+            <Value>4413911906=840=NNGYK/ETGY/20882-1/2026=1=29. KELETINÉ DR.TÓTH ÉVA BORBÁLA</Value>
+            <Value>2478525106=660=NNGYK/ETGY/20883-1/2026=1=30. LIBRA &amp; GEMINI KFT.</Value>
+            <Value>2092561306=748=NNGYK/ETGY/20888-1/2026=1=31. HUNNIA-PATIKA BT.</Value>
+            <Value>2230129906=748=NNGYK/ETGY/20889-1/2026=1=32. HEKLA PATIKA BT</Value>
+            <Value>2014962606=928=NNGYK/ETGY/20891-1/2026=1=33. MIKROFLORA BT.</Value>
+            <Value>2182394706=748=NNGYK/ETGY/20892-1/2026=1=34. ARMORACIA APOTHEKA BT.</Value>
+            <Value>2049769906=748=NNGYK/ETGY/20893-1/2026=1=35. LEONURI BT.</Value>
+            <Value>4387098506=748=NNGYK/ETGY/20894-1/2026=1=36. VÉN KÁROLYNÉ E.V.</Value>
+            <Value>2408803506=928=NNGYK/ETGY/20895-1/2026=1=37. SIMÓ ÉS SZVÉTEK KFT.</Value>
+            <Value>2704017106=440=NNGYK/ETGY/20896-1/2026=1=38. CRISPANA KFT.</Value>
+            <Value>3268099306=440=NNGYK/ETGY/20897-1/2026=1=39. SZENTANDRÁSI GYÓGYSZERTÁR KFT.</Value>
+            <Value>2076404706=440=NNGYK/ETGY/20898-1/2026=1=40. SZABÓ PHARMA BT.</Value>
+            <Value>2149806406=620=NNGYK/ETGY/20899-1/2026=1=41. UTINÉ ÉS TÁRSA BT.</Value>
+            <Value>2086766906=440=NNGYK/ETGY/20900-1/2026=1=42. FEKETE PATIKA BT.</Value>
+            <Value>2102342206=440=NNGYK/ETGY/20901-1/2026=1=43. BODZA PATIKA BT.</Value>
+            <Value>2086676106=440=NNGYK/ETGY/20902-1/2026=1=44. VÁRI-ÉLET PATIKA BT.</Value>
+            <Value>2287685206=550=NNGYK/ETGY/20903-1/2026=1=45. BÁCSKAY PATIKA96 BT.</Value>
+            <Value>2086717106=550=NNGYK/ETGY/20904-1/2026=1=46. FEKETE BOROSTYÁN GYT. BT.</Value>
+            <Value>2086956806=660=NNGYK/ETGY/20905-1/2026=1=47. FARMACIE-PATIKA BT.</Value>
+            <Value>2142729706=840=NNGYK/ETGY/20906-1/2026=1=48. MEZŐGYÁNI PATIKA BT.</Value>
+            <Value>2793436806=660=NNGYK/ETGY/20907-1/2026=1=49. RÁBEMI PHARMA KFT.</Value>
+            <Value>4468694106=928=NNGYK/ETGY/20908-1/2026=1=50. DR NÉMETH DOROTTYA ILONA</Value>
+            <Value>2131890006=440=NNGYK/ETGY/21067-1/2026=1=51. ARANYKORONA  PATIKA  BT.</Value>
+            <Value>2128476806=440=NNGYK/ETGY/21068-1/2026=1=52. ZSÓKA ÉS TÁRSA   BT.</Value>
+            <Value>2131935806=440=NNGYK/ETGY/20909-1/2026=1=53. PARACELSUS  PATIKA  BT.</Value>
+            <Value>1466593206=440=NNGYK/ETGY/21069-1/2026=1=54. DIÁNA- PATIKA  KFT.</Value>
+            <Value>2131929306=440=NNGYK/ETGY/21070-1/2026=1=55. SZENT MIHÁLY PATIKA  BT.</Value>
+            <Value>2493628206=440=NNGYK/ETGY/21072-1/2026=1=56. RÉVÉSZPATIKA GYÓGYSZ. KFT</Value>
+            <Value>2131927906=980=NNGYK/ETGY/20910-1/2026=1=57. VÁNDOR  PATIKA  BT.</Value>
+            <Value>2131925506=440=NNGYK/ETGY/21073-1/2026=1=58. GESZTELYI  PATIKA  BT.</Value>
+            <Value>2131899306=440=NNGYK/ETGY/20911-1/2026=1=59. APIPHARM  PATIKA  BT.</Value>
+            <Value>1401249906=440=NNGYK/ETGY/21074-1/2026=1=60. ARKANGYAL  KFT.</Value>
+            <Value>2131918306=440=NNGYK/ETGY/20912-1/2026=1=61. EQUISETI PATIKA  BT.</Value>
+            <Value>2131901106=730=NNGYK/ETGY/20913-1/2026=1=62. COR PATIKA BT.</Value>
+            <Value>2131910706=550=NNGYK/ETGY/20914-1/2026=1=63. BÜKKÁBRÁNYI  PATIKA  BT.</Value>
+            <Value>2131924806=550=NNGYK/ETGY/21075-1/2026=1=64. KÁROLYI  PATIKA  BT.</Value>
+            <Value>2131926206=730=NNGYK/ETGY/21077-1/2026=1=65. MÁDI KÍGYÓ PATIKA BT.</Value>
+            <Value>2132296506=550=NNGYK/ETGY/20915-1/2026=1=66. IZSÓ PATIKA BT.</Value>
+            <Value>2131939606=910=NNGYK/ETGY/21078-1/2026=1=67. DEÁK  PATIKA  BT.</Value>
+            <Value>2131915206=550=NNGYK/ETGY/21080-1/2026=1=68. FÓKUSZ  PATIKA  BT.</Value>
+            <Value>2882097606=840=NNGYK/ETGY/21081-1/2026=1=69. PUSKÁS-PHARM KFT.</Value>
+            <Value>2132084606=660=NNGYK/ETGY/20916-1/2026=1=70. DR. MANCZA ÉS FIA P. BT.</Value>
+            <Value>2131886906=660=NNGYK/ETGY/20917-1/2026=1=71. RUDA-PHARMA PATIKA BT.</Value>
+            <Value>2433536806=660=NNGYK/ETGY/20918-1/2026=1=72. HAJNAL ÉS TÁRSA PH. KFT.</Value>
+            <Value>1401679206=660=NNGYK/ETGY/21082-1/2026=1=73. ÁRNIKA  PATIKA  KFT.</Value>
+            <Value>2388475906=1200=NNGYK/ETGY/21083-1/2026=1=74. FARM-A-MED 2012  KFT.</Value>
+            <Value>2131919006=660=NNGYK/ETGY/20919-1/2026=1=75. DEZSELÁN  PATIKA  BT.</Value>
+            <Value>2131938906=748=NNGYK/ETGY/21084-1/2026=1=76. BELLADONNA  PATIKA  BT.</Value>
+            <Value>2032711806=748=NNGYK/ETGY/20921-1/2026=1=77. IRISZ  PATIKA  BT.</Value>
+            <Value>2131922406=748=NNGYK/ETGY/20922-1/2026=1=78. ÓCSAI PATIKA  BT.</Value>
+            <Value>2131898606=748=NNGYK/ETGY/21085-1/2026=1=79. BODROG PATIKA BT.</Value>
+            <Value>2132185406=748=NNGYK/ETGY/21086-1/2026=1=80. BŐCSI  PATIKA  BT.</Value>
+            <Value>2418237306=440=NNGYK/ETGY/20923-1/2026=1=81. 3 CSEPP KFT.</Value>
+            <Value>2625983306=440=NNGYK/ETGY/20928-1/2026=1=82. DOMAPHARMA KFT.</Value>
+            <Value>2174128306=440=NNGYK/ETGY/20929-1/2026=1=83. LILA AKÁC 95 BT.</Value>
+            <Value>2039908906=620=NNGYK/ETGY/20931-1/2026=1=84. KAZAY ENDRE BT</Value>
+            <Value>2173907906=440=NNGYK/ETGY/20932-1/2026=1=85. BUDAINÉ ÉS TÁRSAI BT</Value>
+            <Value>2223994306=440=NNGYK/ETGY/20933-1/2026=1=86. VITA VOX BT.</Value>
+            <Value>2173709106=440=NNGYK/ETGY/20935-1/2026=1=87. APÁTFALVA BT</Value>
+            <Value>2173719406=620=NNGYK/ETGY/20936-1/2026=1=88. SOMOGYI BT.</Value>
+            <Value>2173841806=440=NNGYK/ETGY/20938-1/2026=1=89. LEHÓCZKY ÉS TÁRSA BT</Value>
+            <Value>2581533706=440=NNGYK/ETGY/20939-1/2026=1=90. ÓPIUM PATIKA KFT.</Value>
+            <Value>4595601006=440=NNGYK/ETGY/20940-1/2026=1=91. DUDÁS LAJOS BÉLA</Value>
+            <Value>2173893706=550=NNGYK/ETGY/20941-1/2026=1=92. BOROSTYÁN-NAGYMÁGOCS BT.</Value>
+            <Value>2575743106=910=NNGYK/ETGY/20942-1/2026=1=93. PHARMATECUM PATIKA KFT.</Value>
+            <Value>2173634406=660=NNGYK/ETGY/20943-1/2026=1=94. ZÁKÁNYSZÉKI KORONA P. BT</Value>
+            <Value>2086658906=660=NNGYK/ETGY/20944-1/2026=1=95. FEHÉR PATIKA BT</Value>
+            <Value>2174004806=840=NNGYK/ETGY/20945-1/2026=1=96. SZENT FÁBIÁN PATIKA BT.</Value>
+            <Value>2483620906=660=NNGYK/ETGY/20946-1/2026=1=97. ŐRANGYAL MAROSLELE KFT.</Value>
+            <Value>2148440106=748=NNGYK/ETGY/20947-1/2026=1=98. PHARMACON BT.</Value>
+            <Value>2174240406=748=NNGYK/ETGY/20948-1/2026=1=99. PHARMACIA FÖLDEÁK BT</Value>
+            <Value>2162460706=1108=NNGYK/ETGY/20949-1/2026=1=100. GYÓGYÍTÓ KÍGYÓ BT.</Value>
+            <Value>2426804806=748=NNGYK/ETGY/20950-1/2026=1=101. SZENT KERESZT GYTÁR KFT.</Value>
+            <Value>2173302806=748=NNGYK/ETGY/20951-1/2026=1=102. SZÉKFŰ BT</Value>
+            <Value>2511370706=440=NNGYK/ETGY/20952-1/2026=1=103. MIKE-PHARMA KFT.</Value>
+            <Value>2287822506=620=NNGYK/ETGY/20953-1/2026=1=104. MATRICARIA BT.</Value>
+            <Value>1390522806=440=NNGYK/ETGY/20954-1/2026=1=105. MIMIPHARMA KFT.</Value>
+            <Value>1484551206=620=NNGYK/ETGY/20955-1/2026=1=106. CHAMOMILLA-MEDICINA KFT.</Value>
+            <Value>2286959506=620=NNGYK/ETGY/20956-1/2026=1=107. EDIM BT.</Value>
+            <Value>2468318006=620=NNGYK/ETGY/20957-1/2026=1=108. GALENIKA KFT.</Value>
+            <Value>4776852506=730=NNGYK/ETGY/20958-1/2026=1=109. HORVÁTHNÉ DR. KAMUTI GY.</Value>
+            <Value>2287012406=1090=NNGYK/ETGY/20959-1/2026=1=110. FREIVILLIG-PETŐ BT.</Value>
+            <Value>2287988606=550=NNGYK/ETGY/20960-1/2026=1=111. SÁRRÉTPHARMA BT.</Value>
+            <Value>2359782206=730=NNGYK/ETGY/20961-1/2026=1=112. DR. ELEKES ANIKÓ KFT</Value>
+            <Value>2286703606=660=NNGYK/ETGY/20964-1/2026=1=113. BIHARPHARMA BT.</Value>
+            <Value>2426106506=660=NNGYK/ETGY/20965-1/2026=1=114. BÁRÁNDI PATIKA KFT.</Value>
+            <Value>3226984806=748=NNGYK/ETGY/20966-1/2026=1=115. PANAGIA PHARMA KFT.</Value>
+            <Value>2324899906=800=NNGYK/ETGY/20968-1/2026=1=116. ABASÁR PATIKA BT.</Value>
+            <Value>2324896806=440=NNGYK/ETGY/20970-1/2026=1=117. HOMEOPATIKA BT.</Value>
+            <Value>1404345906=440=NNGYK/ETGY/20971-1/2026=1=118. EGRI FŐNIX PATIKA KFT.</Value>
+            <Value>2324972506=440=NNGYK/ETGY/20972-1/2026=1=119. 1+1 PATIKA BT.</Value>
+            <Value>2875131706=440=NNGYK/ETGY/20973-1/2026=1=120. MARCELL PATIKA KFT</Value>
+            <Value>2572866206=440=NNGYK/ETGY/20975-1/2026=1=121. KR PATIKA KFT.</Value>
+            <Value>1477520606=440=NNGYK/ETGY/20976-1/2026=1=122. MÁTÉ PATIKA KFT.</Value>
+            <Value>2324915806=730=NNGYK/ETGY/20977-1/2026=1=123. BALZSAM GYÓGYSZERTÁR BT.</Value>
+            <Value>2876628706=730=NNGYK/ETGY/20978-1/2026=1=124. MAGITÁR KFT</Value>
+            <Value>2667446306=730=NNGYK/ETGY/20979-1/2026=1=125. SAS PATIKA KFT</Value>
+            <Value>2604563006=550=NNGYK/ETGY/20980-1/2026=1=126. KÓCZIÁNNÉ ÉS TÁRSA BT.</Value>
+            <Value>1479953806=550=NNGYK/ETGY/20981-1/2026=1=127. GULIPÁN KFT.</Value>
+            <Value>2704361706=660=NNGYK/ETGY/20982-1/2026=1=128. EVOL-PHARMA KFT.</Value>
+            <Value>2324913406=840=NNGYK/ETGY/20983-1/2026=1=129. KŐRÖSI ÉS TÁRSAI GY.BT.</Value>
+            <Value>3263222006=840=NNGYK/ETGY/20986-1/2026=1=130. PHARMA EGÉSZSÉGŐR KFT.</Value>
+            <Value>2542543106=660=NNGYK/ETGY/20987-1/2026=1=131. RÉPÁSZKY LÁSZLÓNÉ KFT</Value>
+            <Value>2325089706=1020=NNGYK/ETGY/20990-1/2026=1=132. PRIMULA PATIKA BT.</Value>
+            <Value>2324898206=748=NNGYK/ETGY/20991-1/2026=1=133. SALVIA BT</Value>
+            <Value>2324901706=748=NNGYK/ETGY/20993-1/2026=1=134. KRISTÁLY PATIKA BT.</Value>
+            <Value>3226567906=748=NNGYK/ETGY/20994-1/2026=1=135. FEHÉRKŐ PATIKA KFT.</Value>
+            <Value>1397416506=440=NNGYK/ETGY/20995-1/2026=1=136. LÁZÁR PATIKA KFT</Value>
+            <Value>2606337506=440=NNGYK/ETGY/21089-1/2026=1=137. GÁBRIEL ARKANGYAL GYK. BT</Value>
+            <Value>2706103906=440=NNGYK/ETGY/21090-1/2026=1=138. PHARMA-KARD KFT.</Value>
+            <Value>1173846206=800=NNGYK/ETGY/21091-1/2026=1=139. TISZAPARTI KFT</Value>
+            <Value>2605657506=440=NNGYK/ETGY/21093-1/2026=1=140. VARGA GYÓGYSZERKER. BT.</Value>
+            <Value>2605511006=550=NNGYK/ETGY/21095-1/2026=1=141. SZÖGI ZOLTÁN ÉS TÁRSA BT.</Value>
+            <Value>2604694706=660=NNGYK/ETGY/21096-1/2026=1=142. HUMÁN GYÓGYSZERTÁR BT.</Value>
+            <Value>2230630406=660=NNGYK/ETGY/21098-1/2026=1=143. TÜNDEPHARM BT.</Value>
+            <Value>2604498306=660=NNGYK/ETGY/21099-1/2026=1=144. MATASTIKNÉ ÉS TÁRSA BT.</Value>
+            <Value>2198093806=748=NNGYK/ETGY/21100-1/2026=1=145. HORVÁTH ÉS TÁRSA BT.</Value>
+            <Value>5236004406=748=NNGYK/ETGY/21101-1/2026=1=146. MORVAINÉ DR PAPP ESZTER</Value>
+            <Value>2404936006=550=NNGYK/ETGY/21102-1/2026=2=147. IPOLYPHARMA BT.</Value>
+            <Value>2404959706=550=NNGYK/ETGY/21105-1/2026=1=148. PHARMABER BT.</Value>
+            <Value>2404936006=840=NNGYK/ETGY/21106-1/2026=2=149. IPOLYPHARMA BT.</Value>
+            <Value>2404938406=1288=NNGYK/ETGY/21108-1/2026=1=150. ARGENTUM-98 BT.</Value>
+            <Value>2567494106=440=NNGYK/ETGY/21109-1/2026=1=151. JA-RO-BA BT.</Value>
+            <Value>2567092306=440=NNGYK/ETGY/21110-1/2026=1=152. VINCZE PHARMA BT.</Value>
+            <Value>2567129206=620=NNGYK/ETGY/21111-1/2026=1=153. GRANULA BT.</Value>
+            <Value>2568536706=440=NNGYK/ETGY/21113-1/2026=1=154. KAMILLA-PHARMA BT</Value>
+            <Value>2565988306=800=NNGYK/ETGY/21114-1/2026=1=155. KIGYÓGYÍTÓ BT.</Value>
+            <Value>2567651006=620=NNGYK/ETGY/21116-1/2026=1=156. TILI Patika BT.</Value>
+            <Value>2567397106=620=NNGYK/ETGY/21117-1/2026=1=157. KOCSIS ÉS FIA BT.</Value>
+            <Value>1400374506=440=NNGYK/ETGY/21119-1/2026=1=158. PRIVATE PHARMA KFT.</Value>
+            <Value>2015405306=800=NNGYK/ETGY/21122-1/2026=1=159. FEHÉRTÓ-PATIKA BT.</Value>
+            <Value>3207534406=440=NNGYK/ETGY/21124-1/2026=1=160. ROSAMILIA KFT.</Value>
+            <Value>1439963306=440=NNGYK/ETGY/21125-1/2026=2=161. PHARMAVEREST KFT.</Value>
+            <Value>2567595906=730=NNGYK/ETGY/21126-1/2026=1=162. MÁTYÁS PATIKA BT.</Value>
+            <Value>1439963306=550=NNGYK/ETGY/21127-1/2026=2=163. PHARMAVEREST KER. KFT.</Value>
+            <Value>2565287906=730=NNGYK/ETGY/21128-1/2026=1=164. KRASZNA -PHARMA BT.</Value>
+            <Value>2235529806=550=NNGYK/ETGY/21129-1/2026=1=165. GO-DO PHARMA BT.</Value>
+            <Value>2567628006=730=NNGYK/ETGY/21130-1/2026=1=166. AVICENNA BT.</Value>
+            <Value>2567256106=730=NNGYK/ETGY/21132-1/2026=1=167. DOBOSI-EDINA GYTÁR BT.</Value>
+            <Value>3261959706=550=NNGYK/ETGY/21133-1/2026=1=168. KOVA BOTICA KFT.</Value>
+            <Value>2347413006=840=NNGYK/ETGY/21134-1/2026=1=169. PHARMAGRÓ KFT.</Value>
+            <Value>2188820706=660=NNGYK/ETGY/21135-1/2026=1=170. SZÉ-KI-LIEB BT.</Value>
+            <Value>2566890806=840=NNGYK/ETGY/21138-1/2026=1=171. BETULA PATIKA BT.</Value>
+            <Value>2567391906=660=NNGYK/ETGY/21139-1/2026=1=172. HORVÁTH-PHARMA BT.</Value>
+            <Value>1389999606=660=NNGYK/ETGY/21142-1/2026=1=173. PATIKA PORCSALMA KFT.</Value>
+            <Value>2561955706=660=NNGYK/ETGY/21143-1/2026=1=174. CÉDRUS PATIKA BT.</Value>
+            <Value>2754085306=840=NNGYK/ETGY/21144-1/2026=1=175. ANIDIS KFT.</Value>
+            <Value>2707631806=660=NNGYK/ETGY/21145-1/2026=1=176. ESZLÁRI ÍRISZ PATIKA KFT.</Value>
+            <Value>2302451506=748=NNGYK/ETGY/21148-1/2026=1=177. G.A. KFT.</Value>
+            <Value>5183212006=748=NNGYK/ETGY/21149-1/2026=1=178. DR. ÓNODI MARGIT GYÖNGYI</Value>
+            <Value>2430050006=748=NNGYK/ETGY/21150-1/2026=1=179. GUTAY KFT.</Value>
+            <Value>2594843706=928=NNGYK/ETGY/21151-1/2026=1=180. KOVA PHARMA KFT.</Value>
+            <Value>1494073406=928=NNGYK/ETGY/21152-1/2026=1=181. ARANYGYÖMBÉR KFT.</Value>
+            <Value>2564004306=928=NNGYK/ETGY/21153-1/2026=1=182. PRIMULA BT.</Value>
+            <Value>2567377506=748=NNGYK/ETGY/21154-1/2026=1=183. HADADI ÉS NAGY BT.</Value>
+            <Value>2787410906=928=NNGYK/ETGY/21155-1/2026=1=184. HT-MARBEN KFT</Value>
+            <Value>2708504806=1020=NNGYK/ETGY/21296-1/2026=1=185. CREO-MED KFT.</Value>
+            <Value>2882674506=440=NNGYK/ETGY/21292-1/2026=1=186. GLÓRIA PHARMA KFT.</Value>
+            <Value>3284220906=730=NNGYK/ETGY/21297-1/2026=1=187. Diluendum Korlátolt Felelősségű Társaság</Value>
+            <Value>1213660506=550=NNGYK/ETGY/21298-1/2026=1=188. PANNA PHARMA  KFT.</Value>
+            <Value>3266228906=440=NNGYK/ETGY/21299-1/2026=1=189. LX-ÍR PATIKA KFT.</Value>
+            <Value>2364102406=620=NNGYK/ETGY/21300-1/2026=1=190. ALEXIR BT.</Value>
+            <Value>1172932306=550=NNGYK/ETGY/21301-1/2026=1=191. CSENGE GYÓGYSZERTÁR KFT</Value>
+            <Value>2459844806=620=NNGYK/ETGY/21302-1/2026=1=192. FEDÉMES PATIKA BT</Value>
+            <Value>2366226706=440=NNGYK/ETGY/21303-1/2026=1=193. JANZA GYÓGYSZERTÁR BT.</Value>
+            <Value>2456788006=440=NNGYK/ETGY/21304-1/2026=1=194. THABOR PATIKA BT</Value>
+            <Value>2771590306=440=NNGYK/ETGY/21305-1/2026=1=195. MEDICATUS PHARMA KFT.</Value>
+            <Value>2456732306=440=NNGYK/ETGY/21306-1/2026=1=196. GABIKA-PATIKA BT.</Value>
+            <Value>2067061206=550=NNGYK/ETGY/21307-1/2026=1=197. BÁTYI BT.</Value>
+            <Value>2456950706=730=NNGYK/ETGY/21308-1/2026=1=198. AZULÉN PATIKA BT.</Value>
+            <Value>2301828006=440=NNGYK/ETGY/21309-1/2026=1=199. KARA PATIKA KFT.</Value>
+            <Value>3202790106=840=NNGYK/ETGY/21310-1/2026=1=200. CSÓVÁNYOS PATIKA KFT.</Value>
+            <Value>2465985906=440=NNGYK/ETGY/21311-1/2026=1=201. MÁLNALEVÉL PATIKA KFT.</Value>
+            <Value>1428041806=660=NNGYK/ETGY/21313-1/2026=1=202. KOLLER ÉS TÁRSA KFT</Value>
+            <Value>2456877106=748=NNGYK/ETGY/21314-1/2026=1=203. KOCSÉRI-SZENT-ISTVÁNPATBT</Value>
+            <Value>2457121606=440=NNGYK/ETGY/21294-1/2026=2=204. VALKO PATIKA BT.</Value>
+            <Value>2242268006=440=NNGYK/ETGY/21315-1/2026=1=205. APOTHEKA BT.</Value>
+            <Value>2456678606=440=NNGYK/ETGY/21316-1/2026=1=206. BARTAL PATIKA BT.</Value>
+            <Value>2458413906=550=NNGYK/ETGY/21317-1/2026=1=207. GMCS PATIKA BT</Value>
+            <Value>2459843106=620=NNGYK/ETGY/21318-1/2026=2=208. CENTAURII BT</Value>
+            <Value>2456578506=550=NNGYK/ETGY/21319-1/2026=1=209. FARKAS PATIKA BT</Value>
+            <Value>2382817506=550=NNGYK/ETGY/21320-1/2026=1=210. UREUSZ PATIKA KFT.</Value>
+            <Value>2366113206=440=NNGYK/ETGY/21321-1/2026=1=211. SÁRISÁPI FEKETE SAS P BT.</Value>
+            <Value>4883533606=748=NNGYK/ETGY/21322-1/2026=1=212. BERCHI ANNA</Value>
+            <Value>1396581306=440=NNGYK/ETGY/21323-1/2026=1=213. PLANTA BELLADONNA GYT KFT</Value>
+            <Value>2791807206=660=NNGYK/ETGY/21324-1/2026=1=214. KAMILLAVIRÁG PATIKA KFT</Value>
+            <Value>2611120306=440=NNGYK/ETGY/21325-1/2026=1=215. AMARILLISZ GYÓGYSZERTÁR K</Value>
+            <Value>2492659906=550=NNGYK/ETGY/21326-1/2026=1=216. KEHELY PATIKA KFT</Value>
+            <Value>2460761806=748=NNGYK/ETGY/21327-1/2026=1=217. ARANYHÁRS BT.</Value>
+            <Value>3251644906=440=NNGYK/ETGY/21328-1/2026=1=218. MEDITÉKA PATIKA KFT.</Value>
+            <Value>1429909006=550=NNGYK/ETGY/21329-1/2026=1=219. TARJÁNI GYÓGYSZERTÁR KFT</Value>
+            <Value>5073887206=748=NNGYK/ETGY/21330-1/2026=1=220. BALATON EMŐKE</Value>
+            <Value>2459843106=620=NNGYK/ETGY/21331-1/2026=2=221. CENTAURII BT</Value>
+            <Value>2181091406=748=NNGYK/ETGY/21332-1/2026=1=222. KABBALAH PATIKA BT</Value>
+            <Value>2457099206=550=NNGYK/ETGY/21295-1/2026=1=223. KUTAS PATIKA BT</Value>
+            <Value>2534963206=748=NNGYK/ETGY/21333-1/2026=1=224. BOLCSEK PATIKA KFT</Value>
+            <Value>1237627206=748=NNGYK/ETGY/21334-1/2026=1=225. DR. ZÓLYOMI ÉS TÁRSA KFT</Value>
+            <Value>2457121606=660=NNGYK/ETGY/21335-1/2026=2=226. VALKÓ PATIKA BT</Value>
+            <Value>2780960606=620=NNGYK/ETGY/21336-1/2026=1=227. BÖRZSÖNY PATIKA KFT.</Value>
+            <Value>2459211206=748=NNGYK/ETGY/21337-1/2026=1=228. R.K.K.M. BT</Value>
+            <Value>1405205506=550=NNGYK/ETGY/21338-1/2026=1=229. LEVEND-MED KFT</Value>
+            <Value>2275096106=800=NNGYK/ETGY/21421-1/2026=1=230. SZENTKIRÁLY PATIKA KFT.</Value>
+            <Value>2009325706=440=NNGYK/ETGY/21422-1/2026=1=231. BÜKKÖSDI PATIKA BT.</Value>
+            <Value>2009313006=800=NNGYK/ETGY/21423-1/2026=1=232. DOXI BT.</Value>
+            <Value>2010927306=620=NNGYK/ETGY/21424-1/2026=1=233. SKÓCIAI SZENT MARGIT BT.</Value>
+            <Value>2663964406=550=NNGYK/ETGY/21425-1/2026=1=234. CURATUS PHARMA 128 KFT.</Value>
+            <Value>2009452606=730=NNGYK/ETGY/21426-1/2026=1=235. SZALAI ÉS TÁRSA BT.</Value>
+            <Value>2009215306=730=NNGYK/ETGY/21427-1/2026=1=236. ZEGNÁL KER. BT.</Value>
+            <Value>2228525006=550=NNGYK/ETGY/21428-1/2026=1=237. FUCHSNÉ ÉS TÁRSA BT.</Value>
+            <Value>2010708206=840=NNGYK/ETGY/21429-1/2026=1=238. FLOS BT.</Value>
+            <Value>4353713606=928=NNGYK/ETGY/21430-1/2026=1=239. DR. GÁSPÁR LÁSZLÓ</Value>
+            <Value>2207122206=440=NNGYK/ETGY/21775-1/2026=1=240. BODAJKI GYÓGYFORRÁS BT.</Value>
+            <Value>1391282206=440=NNGYK/ETGY/21777-1/2026=1=241. LEPSÉNYI TURUL KFT.</Value>
+            <Value>2207258406=440=NNGYK/ETGY/21779-1/2026=1=242. DR TÓTH PATIKA BT.</Value>
+            <Value>2204439006=440=NNGYK/ETGY/21780-1/2026=1=243. GALENUS BT.</Value>
+            <Value>2207228506=440=NNGYK/ETGY/21781-1/2026=1=244. SEMPERVIVUM BT.</Value>
+            <Value>2578427706=620=NNGYK/ETGY/21815-1/2026=1=245. VANÍLIA GYÓGYSZERTÁR KFT</Value>
+            <Value>1453494406=440=NNGYK/ETGY/21782-1/2026=1=246. HOVORKA KFT.</Value>
+            <Value>2907767606=680=NNGYK/ETGY/21783-/2026=1=247. EGÉSZSÉGÉRT-96 PATIKA BT.</Value>
+            <Value>2207036206=550=NNGYK/ETGY/21784-1/2026=1=248. FICZEK  BT.</Value>
+            <Value>2207090806=550=NNGYK/ETGY/21785-1/2026=1=249. MAVI PATIKA BT.</Value>
+            <Value>1390253106=550=NNGYK/ETGY/21789-1/2026=1=250. SYNERGIA MEGVÁLTÓ KFT</Value>
+            <Value>2428343606=660=NNGYK/ETGY/21792-1/2026=1=251. DEÁK GYÓGYSZERTÁR KFT.</Value>
+            <Value>2793516306=748=NNGYK/ETGY/21793-1/2026=1=252. FLORIDUS PATIKA KFT</Value>
+            <Value>2207116706=928=NNGYK/ETGY/21798-1/2026=1=253. DR.MÉRAI BT.</Value>
+            <Value>2249035106=620=NNGYK/ETGY/21461-1/2026=1=254. SZENT MARGIT GYT.-SZIL BT</Value>
+            <Value>2250414806=440=NNGYK/ETGY/21467-1/2026=1=255. SAS ÉS TÁRSA GYÓGYSZ. BT.</Value>
+            <Value>2141529606=620=NNGYK/ETGY/21469-1/2026=1=256. SZENT ERZSÉBET PATIKA BT</Value>
+            <Value>2726052006=620=NNGYK/ETGY/21470-1/2026=1=257. SZÓRÁDI TAMÁS ÉS TSA. BT</Value>
+            <Value>2248856306=620=NNGYK/ETGY/21471-1/2026=1=258. LÖVŐ-PHARMA   BT.</Value>
+            <Value>2249069806=440=NNGYK/ETGY/21472-1/2026=1=259. CSONKA-VARGA  BT.</Value>
+            <Value>2246534206=910=NNGYK/ETGY/21473-1/2026=1=260. ALTHAEA  BT.</Value>
+            <Value>2249454406=670=NNGYK/ETGY/21475-1/2026=1=261. HORVÁTH-PATIKA GYÓGYSZ.BT</Value>
+            <Value>1496454706=910=NNGYK/ETGY/21476-1/2026=1=262. SASY-SIPICINA 2009 KFT.</Value>
+            <Value>2248694906=730=NNGYK/ETGY/21478-1/2026=1=263. LAXTER-PHARMACIA BT.</Value>
+            <Value>2248922706=1020=NNGYK/ETGY/21479-1/2026=1=264. D.M.H. GYÓGYSZERÉSZ BT</Value>
+            <Value>2466242806=660=NNGYK/ETGY/21480-1/2026=1=265. SZIGETKÖZ PATIKA KFT.</Value>
+            <Value>2248757906=840=NNGYK/ETGY/21481-1/2026=1=266. HECZBER-96  BT.</Value>
+            <Value>2425670006=660=NNGYK/ETGY/21482-1/2026=1=267. MEDIRED KFT.</Value>
+            <Value>2248417406=748=NNGYK/ETGY/21483-1/2026=1=268. MEDIKUM BT.</Value>
+            <Value>1482593006=748=NNGYK/ETGY/21484-1/2026=1=269. ÁRNIKA MED KFT.</Value>
+            <Value>2249425206=928=NNGYK/ETGY/21485-1/2026=1=270. FOGARASI ÉS TÁRSA  BT.</Value>
+            <Value>2249822506=748=NNGYK/ETGY/21487-1/2026=1=271. SYLVERMED BT.</Value>
+            <Value>3284283806=440=NNGYK/ETGY/21488-1/2026=1=272. Szitás Pharma Kft.</Value>
+            <Value>3291198506=440=NNGYK/ETGY/21489-1/2026=1=273. Aranypálma Patika Kft.</Value>
+            <Value>2524693106=620=NNGYK/ETGY/21347-1/2026=1=274. DOROCATHARINA BT.</Value>
+            <Value>2523810906=440=NNGYK/ETGY/21349-1/2026=1=275. ISTENI GONDVISELÉS  BT.</Value>
+            <Value>2186857706=440=NNGYK/ETGY/21351-1/2026=1=276. MAGYAR KIRÁLY  BT.</Value>
+            <Value>2525809706=800=NNGYK/ETGY/21352-1/2026=1=277. MERNYE PATIKA BT.</Value>
+            <Value>1393215006=440=NNGYK/ETGY/21353-1/2026=1=278. PATRONA KFT</Value>
+            <Value>2707557506=620=NNGYK/ETGY/21354-1/2026=1=279. REMÉNY GYÓGYSZERTÁR KFT</Value>
+            <Value>2525151906=440=NNGYK/ETGY/21356-1/2026=1=280. FÜREDI PATIKA BT.</Value>
+            <Value>2541189206=800=NNGYK/ETGY/21358-1/2026=1=281. SZULOK GYÓYGSZERTÁR KFT.</Value>
+            <Value>2092726806=800=NNGYK/ETGY/21359-1/2026=1=282. KUTAS GYÓGYSZERTÁR BT.</Value>
+            <Value>2494275106=550=NNGYK/ETGY/21360-1/2026=1=283. BÖHÖNYE GYÓGYSZERTÁR KFT.</Value>
+            <Value>2079093006=550=NNGYK/ETGY/21362-1/2026=1=284. ZÁKÁNYI PATIKA BT.</Value>
+            <Value>2524998906=550=NNGYK/ETGY/21363-1/2026=1=285. Q ÉS P PATIKA BT.</Value>
+            <Value>2526357206=730=NNGYK/ETGY/21364-1/2026=1=286. CSIPKEBOGYÓ PATIKA BT.</Value>
+            <Value>2525779706=730=NNGYK/ETGY/21365-1/2026=1=287. ÁDÁNDI PATIKA BT.</Value>
+            <Value>2524684506=840=NNGYK/ETGY/21366-1/2026=1=288. AFRIKÁNA BT.</Value>
+            <Value>2477371706=840=NNGYK/ETGY/21367-1/2026=1=289. JÉZUS SZÍVE GYÓGY.TÁR KFT</Value>
+            <Value>2524636406=748=NNGYK/ETGY/21368-1/2026=1=290. F.G.H. PATIKA BT</Value>
+            <Value>1417054606=988=NNGYK/ETGY/21369-1/2026=1=291. ZSILKA PATIKA KFT.</Value>
+            <Value>2647185106=440=NNGYK/ETGY/21440-1/2026=1=292. VIKTÓRIA-PHARMA BT</Value>
+            <Value>2216260906=620=NNGYK/ETGY/21441-1/2026=1=293. HEDERA BT.</Value>
+            <Value>2647073306=800=NNGYK/ETGY/21442-1/2026=1=294. PHARMA-MEN BT.</Value>
+            <Value>2647252206=550=NNGYK/ETGY/21443-1/2026=1=295. GYÖNGYPHARMA BT</Value>
+            <Value>2647980406=550=NNGYK/ETGY/21444-1/2026=1=296. KLOPCSIKNÉ ÉS TÁRSA BT</Value>
+            <Value>2647184406=840=NNGYK/ETGY/21445-1/2026=1=297. SZENT IVÁN PATIKA  BT</Value>
+            <Value>2647188206=660=NNGYK/ETGY/21446-1/2026=1=298. MÁNYOKI PATIKA BT</Value>
+            <Value>2543141206=660=NNGYK/ETGY/21447-1/2026=1=299. ELLEN-SZER KFT</Value>
+            <Value>1341230806=928=NNGYK/ETGY/21448-1/2026=1=300. BÓBITA PHARMA KFT.</Value>
+            <Value>2647204106=748=NNGYK/ETGY/21450-1/2026=1=301. LOBÉLIA BT</Value>
+            <Value>2647928206=748=NNGYK/ETGY/21451-1/2026=1=302. FONTANA GYÓGYSZERTÁR BT</Value>
+            <Value>2647962206=748=NNGYK/ETGY/21452-1/2026=1=303. DR.ORBÁN JUDIT BT.</Value>
+            <Value>2686694106=620=NNGYK/ETGY/21587-1/2026=1=304. SALVATOR BT.</Value>
+            <Value>2233275406=440=NNGYK/ETGY/21588-1/2026=1=305. ŐRSÉGI ENCIÁN BT.</Value>
+            <Value>2686679006=440=NNGYK/ETGY/21589-1/2026=1=306. KISS-KORONA PATIKA BT.</Value>
+            <Value>2686986506=440=NNGYK/ETGY/21590-1/2026=1=307. GENCSAPÁTI GYÓGYSZERT.BT.</Value>
+            <Value>1395416706=550=NNGYK/ETGY/21591-1/2026=1=308. ARCANUM KFT</Value>
+            <Value>2686996806=928=NNGYK/ETGY/21592-1/2026=1=309. TÉLOSZ-PHARMA BT.</Value>
+            <Value>1433839106=748=NNGYK/ETGY/21593-1/2026=1=310. PHARMAZEN KFT</Value>
+            <Value>1471495706=620=NNGYK/ETGY/21680-1/2026=1=311. MEDICRIS GYÓGYSZKER. KFT.</Value>
+            <Value>1439209006=800=NNGYK/ETGY/21681-1/2026=1=312. GYURKÓ ÉS MESTER KFT.</Value>
+            <Value>1416350206=800=NNGYK/ETGY/21682-1/2026=1=313. MANDRAGÓRA-VITAL KFT.</Value>
+            <Value>2726061606=440=NNGYK/ETGY/21684-1/2026=1=314. GEL-MED BT. JULIANUS GYT.</Value>
+            <Value>2599357806=550=NNGYK/ETGY/21685-1/2026=1=315. PÁFRÁNY PATIKA 99 KFT</Value>
+            <Value>2234789906=730=NNGYK/ETGY/21686-1/2026=1=316. NEMES CSALÁDI PATIKA</Value>
+            <Value>1499206106=550=NNGYK/ETGY/21688-1/2026=1=317. ZSÁLYA GYÓGYSZERTÁR KFT.</Value>
+            <Value>3247198406=550=NNGYK/ETGY/21689-1/2026=1=318. RENDEKI PATIKA KFT.</Value>
+            <Value>2667584206=660=NNGYK/ETGY/21690-1/2026=1=319. CSOPAKI SALVATOR KFT</Value>
+            <Value>2726131806=660=NNGYK/ETGY/21691-1/2026=1=320. TÁBOROSI ÉS TÁRSA BT.</Value>
+            <Value>2544435906=660=NNGYK/ETGY/21693-1/2026=1=321. G-PATIKA KFT.</Value>
+            <Value>2574295606=840=NNGYK/ETGY/21694-1/2026=1=322. DR. HERTELENDY ÉS TRS.KFT</Value>
+            <Value>2726140406=660=NNGYK/ETGY/21696-1/2026=1=323. PARACELSUS 2000 BT.</Value>
+            <Value>1411941706=840=NNGYK/ETGY/21697-1/2026=1=324. PANAX-VITA KFT</Value>
+            <Value>2038241606=748=NNGYK/ETGY/21698-1/2026=1=325. VARGA GYÓGYSZERÉSZETI BT.</Value>
+            <Value>2726033106=1108=NNGYK/ETGY/21699-1/2026=1=326. MÁTYÁSNÉ ÉS TÁRSAI BT.</Value>
+            <Value>2726231906=748=NNGYK/ETGY/21700-1/2026=1=327. AMETISZT PATIKA BT.</Value>
+            <Value>2503485706=748=NNGYK/ETGY/21701-1/2026=1=328. CITROM PATIKA KFT.</Value>
+            <Value>2726144206=748=NNGKY/ETGY/21799-1/2026=1=329. ÚJ GOLD -PHARMA BT.</Value>
+            <Value>2769588106=440=NNGYK/ETGY/21431-1/2026=1=330. ZALAKAROSI TERMÁL GYT. BT</Value>
+            <Value>2769584306=440=NNGYK/ETGY/21432-1/2026=1=331. PACSAI FEKETE SAS GYT. BT</Value>
+            <Value>2769514206=620=NNGYK/ETGY/21433-1/2026=1=332. ZALABÉRI ARANYÁG GYT. BT.</Value>
+            <Value>2769581206=440=NNGYK/ETGY/21434-1/2026=1=333. ZALAI HÁRSFA GYT. BT.</Value>
+            <Value>2769583606=910=NNGYK/ETGY/21435-1/2026=1=334. ZALAI NYÍRFA GYT BT.</Value>
+            <Value>2769547206=910=NNGYK/ETGY/21436-1/2026=1=335. ZALAI SZENT ANTAL GYT. BT</Value>
+            <Value>2769585006=748=NNGYK/ETGY/21437-1/2026=1=336. AESCULAP 98 BT</Value>
+            <Value>2769672706=748=NNGYK/ETGY/21438-1/2026=1=337. KEHIDAI MARGARÉTA GYT. BT</Value>
+            <Value>5483531106=748=NNGYK/ETGY/21439-1/2026=1=338. TOMPOS LILLA</Value>
         </Matrix>
         <Matrix name="altalanos_irányítószám">
             <Value>Budapest;1007</Value>
@@ -11745,38 +12082,28 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="warning">
-            <CalcId>18491</CalcId>
-            <CalcId>18492</CalcId>
-            <CalcId>18494</CalcId>
-            <CalcId>18490</CalcId>
-            <CalcId>18493</CalcId>
-            <CalcId>18486</CalcId>
-            <CalcId>38</CalcId>
+            <CalcId>18647</CalcId>
             <CalcId>18644</CalcId>
-            <CalcId>18500</CalcId>
-            <Msg>[ÖNELLENŐRZÉS] Ha a "Bevallás jellemzői" mezőcsoportban nem jelölték az önellenőrzés tényét (Bevallás jellege=O), abban az esetben az "ÖNELLENŐRZÉS " menüpont nem nyitható meg. (Hibakód=&lt;M040&gt;)</Msg>
+            <CalcId>38</CalcId>
+            <Msg>[ÖNELLENŐRZÉS] Ha a "Bevallás jellemzői" mezőcsoportban nem töltötték ki az önellenőrzés tényét (Bevallás jellege=O), abban az esetben az "ÖNELLENŐRZÉS " menüpont nem nyitható meg. (Hibakód=&lt;M040&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
-            <CalcId>18519</CalcId>
-            <CalcId>18470</CalcId>
-            <CalcId>42</CalcId>
-            <CalcId>18647</CalcId>
-            <CalcId>18645</CalcId>
-            <Msg>Az "Átvezetési és kiutalási kérelem" mezőcsoport akkor tölthető ki, ha a "Kiutalási adatok" mezőcsoportban jelölt az "Átvezetési kérelem" mező. (Hibakód=&lt;M622&gt;)</Msg>
+            <CalcId>18468</CalcId>
+            <CalcId>18643</CalcId>
+            <CalcId>40</CalcId>
+            <Msg>[FAKTORÁLÁS] A "FAKTORÁLÁS" mezőcsoport akkor tölthető ki, ha a "Faktorálás adat" mezőcsoport kitöltött. (Hibakód=&lt;M407&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="warning">
-            <CalcId>18520</CalcId>
-            <CalcId>18469</CalcId>
-            <CalcId>18069</CalcId>
-            <CalcId>18648</CalcId>
-            <CalcId>18646</CalcId>
-            <Msg>Az "Átvezetési és kiutalási kérelem" mezőcsoport akkor tölthető ki, ha a bevallás jellege:O esetén az "ÖNELLENŐRZÉS" menüpont "A juttatás változása" mezőjében pozitív érték szerepel, vagy ha "Az önellenőrzési pótlék összege" összesen mezőjében negatív összeg található, vagy a bevallás jellege: "üres"  (alapbevallás) esetén  a "JUTTATÁSOK BEVALLÁSA" menüpont legalább egy sorában a "A bevallott juttatás összege" -"A 26110-es igénylőlapokon igényelt összeg" mezők különbsége &gt;0. Ha az "ÖNELLENŐRZÉS" menüpont "Az önellenőrzési pótlék összege" mezőben pozitív összeg szerepel, akkor átvezetés nem történhet !Kizárólag az "ÖNELLENŐRZÉS" menüpont  "Az önellenőrzési pótlék összege" összesen mezőjében lévő negatív összeg vezethető át az "Átvezetési és kiutalási kérelem" mezőcsoportban, (ha átvezetést/részbeni kiutalást kér, az "ÖNELLENŐRZÉS" menüpontban az "Az önellenőrzési pótlék összege" összesen  mezőben szereplő tételről rendelkeznie kell). (Hibakód=&lt;M614&gt;)</Msg>
+            <CalcId>18470</CalcId>
+            <CalcId>18645</CalcId>
+            <CalcId>42</CalcId>
+            <Msg>Az "Átvezetési és kiutalási kérelem" mezőcsoport akkor tölthető ki, ha a "Kiutalási adatok" mezőcsoportban kitöltött az "Átvezetési kérelem" mező. (Hibakód=&lt;M622&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="warning">
-            <CalcId>18468</CalcId>
-            <CalcId>40</CalcId>
-            <CalcId>18643</CalcId>
-            <Msg>[FAKTORÁLÁS] A "FAKTORÁLÁS" mezőcsoport akkor tölthető ki, ha a "Faktorálás adat" mezőcsoport jelölt. (Hibakód=&lt;M407&gt;)</Msg>
+            <CalcId>18469</CalcId>
+            <CalcId>18646</CalcId>
+            <CalcId>18069</CalcId>
+            <Msg>Az "Átvezetési és kiutalási kérelem" mezőcsoport akkor tölthető ki, ha a bevallás jellege:O esetén az "ÖNELLENŐRZÉS" menüpont "A juttatás változása" mezőjében pozitív érték szerepel, vagy ha "Az önellenőrzési pótlék összege" összesen mezőjében negatív összeg található, vagy a bevallás jellege: "üres"  (alapbevallás) esetén  a "JUTTATÁSOK BEVALLÁSA" menüpont legalább egy sorában a "A bevallott juttatás összege" -"A 26110-es igénylőlapokon igényelt összeg" mezők különbsége &gt;0. Ha az "ÖNELLENŐRZÉS" menüpont "Az önellenőrzési pótlék összege" mezőben pozitív összeg szerepel, akkor átvezetés nem történhet !Kizárólag az "ÖNELLENŐRZÉS" menüpont  "Az önellenőrzési pótlék összege" összesen mezőjében lévő negatív összeg vezethető át az "Átvezetési és kiutalási kérelem" mezőcsoportban, (ha átvezetést/részbeni kiutalást kér, az "ÖNELLENŐRZÉS" menüpontban az "Az önellenőrzési pótlék összege" összesen  mezőben szereplő tételről rendelkeznie kell). (Hibakód=&lt;M614&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="warning">
             <CalcId>18499</CalcId>
@@ -12026,11 +12353,11 @@
         </Message>
         <Message id="18" msgLevel="error">
             <CalcId>287</CalcId>
-            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" mező:O (önellenőrzés), és az "ÖNELLENŐRZÉS" menüpontban nem jelölte az ismételt önellenőrzést, akkor az 1-20. sorokban kell adatnak lennie. (Hibakód=&lt;M201&gt;)</Msg>
+            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" mező:O (önellenőrzés), és az "ÖNELLENŐRZÉS" menüpontban nem töltötte ki az ismételt önellenőrzést, akkor az 1-20. sorokban kell adatnak lennie. (Hibakód=&lt;M201&gt;)</Msg>
         </Message>
         <Message id="19" msgLevel="error">
             <CalcId>289</CalcId>
-            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" mezőben az "O" jelölt, tehát önellenőrzést nyújt be, akkor a "JUTTATÁSOK BEVALLÁSA" menüpontban és a az "ÖNELLENŐRZÉS" menüpontban legalább egy sort ki kell tölteni. (Hibakód=&lt;M217&gt;)</Msg>
+            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" mezőben az "O" kitöltött, tehát önellenőrzést nyújt be, akkor a "JUTTATÁSOK BEVALLÁSA" menüpontban és a az "ÖNELLENŐRZÉS" menüpontban legalább egy sort ki kell tölteni. (Hibakód=&lt;M217&gt;)</Msg>
         </Message>
         <Message id="20" msgLevel="error">
             <CalcId>301</CalcId>
@@ -12105,7 +12432,7 @@
             <CalcId>100124</CalcId>
             <CalcId>100125</CalcId>
             <CalcId>100126</CalcId>
-            <Msg>Ha az "Átvezetési és kiutalás kérelem" mezőcsoportban a  "Jóváírandó" összeg mezőben összeg szerepel, akkor a "Kiutalási adatok" mezőcsoportban az "Átvezetési kérelem mellékelve" mezőt jelölni kell (vagy ha nem kér átvezetést, és az "Átvezetési és kiutalás kérelem" mezőcsoport kitöltött maradt, az adatokat kérjük törölje) ! (Hibakód=&lt;M607&gt;)</Msg>
+            <Msg>Ha az "Átvezetési és kiutalás kérelem" mezőcsoportban a  "Jóváírandó" összeg mezőben összeg szerepel, akkor a "Kiutalási adatok" mezőcsoportban az "Átvezetési kérelem mellékelve" mezőt ki kell tölteni (vagy ha nem kér átvezetést, és az "Átvezetési és kiutalás kérelem" mezőcsoport kitöltött maradt, az adatokat kérjük törölje) ! (Hibakód=&lt;M607&gt;)</Msg>
         </Message>
         <Message id="27" msgLevel="error">
             <CalcId>100127</CalcId>
@@ -12589,7 +12916,7 @@
         </Message>
         <Message id="85" msgLevel="error">
             <CalcId>811</CalcId>
-            <Msg>[AZONOSÍTÓ ADATOK] A "Bevallás jellemzői" mezőcsoportban a "Bevallás jellege" mezőben a  a következő jelölések szerepelhetnek: F,V,A,E, M,D. (Hibakód=&lt;M088&gt;)</Msg>
+            <Msg>[AZONOSÍTÓ ADATOK] A "Bevallás jellemzői" mezőcsoportban a "Bevallás jellege" mezőben a  a következő kitöltések lehetségesek: F,V,A,E, M,D. (Hibakód=&lt;M088&gt;)</Msg>
         </Message>
         <Message id="86" msgLevel="error">
             <CalcId>194</CalcId>
@@ -12748,12 +13075,12 @@
         <Message id="112" msgLevel="error">
             <CalcId>17988</CalcId>
             <CalcId>17989</CalcId>
-            <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Önellenőrzés esetén a "Kiutalási adatok" mezőcsoportban a "Teljes összegének kiutalását kéri" mező, vagy az "Átvezetési kérelem mellékelve" mező jelölése akkor lehetséges, ha az "ÖNELLENŐRZÉS" menüpont "A Juttatás változása" mezők valamelyikében legalább egy mező pozitív összeg, vagy az "ÖNELLENŐRZÉS" menüpont 22 sor "Az önellenőrzési pótlék összege" mezőben negatív szám szerepel. (Hibakód=&lt;M065&gt;)</Msg>
+            <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Önellenőrzés esetén a "Kiutalási adatok" mezőcsoportban a "Teljes összegének kiutalását kéri" mező, vagy az "Átvezetési kérelem mellékelve" mező kitöltése akkor lehetséges, ha az "ÖNELLENŐRZÉS" menüpont "A Juttatás változása" mezők valamelyikében legalább egy mező pozitív összeg, vagy az "ÖNELLENŐRZÉS" menüpont 22 sorában az "Az önellenőrzési pótlék összege" mezőben negatív szám szerepel. (Hibakód=&lt;M065&gt;)</Msg>
         </Message>
         <Message id="113" msgLevel="error">
             <CalcId>17994</CalcId>
             <CalcId>17992</CalcId>
-            <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Alapbevallás esetén a "Kiutalási adatok" mezőcsoportban a "Teljes összeg kiutalását kéri", vagy az "Átvezetési kérelem mellékelve" mezők egyike akkor lehet jelölve, ha a "JUTTATÁSOK BEVALLÁSA" menüpontban legalább egy sorban a "Bevallott juttatás összege" és a "A 26110-es igénylőlapokon igényelt összeg" mezők különbsége nagyobb, mint nulla.  (Hibakód=&lt;M066&gt;)</Msg>
+            <Msg>[ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM] Alapbevallás esetén a "Kiutalási adatok" mezőcsoportban a "Teljes összeg kiutalását kéri", vagy az "Átvezetési kérelem mellékelve" mezők egyike akkor lehet kitöltött, ha a "JUTTATÁSOK BEVALLÁSA" menüpontban legalább egy sorban a "Bevallott juttatás összege" és a "A 26110-es igénylőlapokon igényelt összeg" mezők különbsége nagyobb, mint nulla.  (Hibakód=&lt;M066&gt;)</Msg>
         </Message>
         <Message id="114" msgLevel="error">
             <CalcId>18125</CalcId>
@@ -12763,7 +13090,7 @@
         </Message>
         <Message id="115" msgLevel="error">
             <CalcId>18364</CalcId>
-            <Msg>[ÖNELLENŐRZÉS] Alapbevallás esetén (Bevallás jellege üres az "AZONOSÍTÓ ADATOK" menüpontban) a "JUTTATÁSOK BEVALLÁSA" menüpontban az adott időszakra előlegként igénybevett támogatási előleg kisebb összegű, mint igénybevehető támogatás összege, vagy önellenőrzés esetén az "ÖNELLENŐRZÉS" menüpontban: a "A juttatás változása" mezőben pozitív, vagy a 22 sor "Az önellenőrzési pótlék összege" mezőben negatív összeg szerepel, erről az adózó részére járó összegről az "ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM" menüpont "Kiutalási adatok" mezőcsoportban  rendelkezni kell egy, de csak egy jelölés tehető (vagy átvezetés, vagy teljes kiutalás, vagy kiutalást nem kér).  (Hibakód=&lt;M214&gt;)</Msg>
+            <Msg>[ÖNELLENŐRZÉS] Alapbevallás esetén (Bevallás jellege üres az "AZONOSÍTÓ ADATOK" menüpontban) a "JUTTATÁSOK BEVALLÁSA" menüpontban az adott időszakra előlegként igénybevett támogatási előleg kisebb összegű, mint igénybevehető támogatás összege, vagy önellenőrzés esetén az "ÖNELLENŐRZÉS" menüpontban: a "A juttatás változása" mezőben pozitív, vagy a 22 sor "Az önellenőrzési pótlék összege" mezőben negatív összeg szerepel, erről az adózó részére járó összegről az "ÁTVEZETÉSI ÉS KIUTALÁSI KÉRELEM" menüpont "Kiutalási adatok" mezőcsoportban  rendelkezni kell egy, de csak egy lehetőség választható (vagy átvezetés, vagy teljes kiutalás, vagy kiutalást nem kér).  (Hibakód=&lt;M214&gt;)</Msg>
         </Message>
         <Message id="116" msgLevel="error">
             <CalcId>18474</CalcId>
@@ -12868,7 +13195,7 @@
             <CalcId>18400</CalcId>
             <CalcId>18400</CalcId>
             <CalcId>18400</CalcId>
-            <Msg>[JUTTATÁSOK BEVALLÁSA] Ha a "A 26110-es igénylőlapokon igényelt összeg kódja" mezőbe  2-es jelölést tett (volt erre az időszakra egyszeri támogatási előlege), akkor a bevallás csak az igénylés tárgy-negyedévének UTOLSÓ HÓNAPJÁRA vonatkozhat (az igénylési hónap csak 3, 6, 9, 12 lehet)! (Hibakód=&lt;M103&gt;)</Msg>
+            <Msg>[JUTTATÁSOK BEVALLÁSA] Ha a "A 26110-es igénylőlapokon igényelt összeg kódja" mezőbe  2-es szám kitöltött (volt erre az időszakra egyszeri támogatási előlege), akkor a bevallás csak az igénylés tárgy-negyedévének UTOLSÓ HÓNAPJÁRA vonatkozhat (az igénylési hónap csak 3, 6, 9, 12 lehet)! (Hibakód=&lt;M103&gt;)</Msg>
         </Message>
         <Message id="134" msgLevel="error">
             <CalcId>18407</CalcId>
@@ -13402,7 +13729,7 @@
         </Message>
         <Message id="153" msgLevel="error">
             <CalcId>18054</CalcId>
-            <Msg>Ha jelölte az átvezetési kérelem kitöltését a "Kiutalási adatok" mezőcsoportban , akkor az "Átvezetési és kiutalási kérelem" mezőcsoportot is ki kell tölteni (a kitöltést csak az első sorral kezdheti)! (Hibakód=&lt;M610&gt;)</Msg>
+            <Msg>Ha kitöltötte az átvezetési kérelmet a "Kiutalási adatok" mezőcsoportban , akkor az "Átvezetési és kiutalási kérelem" mezőcsoportot is ki kell tölteni (a kitöltést csak az első sorral kezdheti)! (Hibakód=&lt;M610&gt;)</Msg>
         </Message>
         <Message id="154" msgLevel="error">
             <CalcId>18372</CalcId>
@@ -13518,7 +13845,7 @@
         </Message>
         <Message id="159" msgLevel="warning">
             <CalcId>187</CalcId>
-            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" mező: "O" (önellenőrzés) és az önellenőrzés ismételt önellenőrzésre vonatkozik, akkor az "ÖNELLENŐRZÉS" menüpontban ezt jelölni kell. (Hibakód=&lt;M215&gt;)</Msg>
+            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" mező: "O" (önellenőrzés) és az önellenőrzés ismételt önellenőrzésre vonatkozik, akkor az "ÖNELLENŐRZÉS" menüpontban ezt ki kell tölteni. (Hibakód=&lt;M215&gt;)</Msg>
         </Message>
         <Message id="160" msgLevel="error">
             <CalcId>467</CalcId>
@@ -13707,7 +14034,7 @@
             <CalcId>18105</CalcId>
             <CalcId>18106</CalcId>
             <CalcId>18107</CalcId>
-            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" =O (önellenőrzés), és az "ÖNELLENŐRZÉS" menüpontban az ismételt önellenőrzés mezőt jelölte, akkor vagy az 1-20. sorokban, vagy a 22 sor "Az önellenőrzési pótlék összege" mezőben kell adatanak lennie. Egyidejűleg nem lehet. (Hibakód=&lt;M211&gt;)</Msg>
+            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" =O (önellenőrzés), és az "ÖNELLENŐRZÉS" menüpontban az ismételt önellenőrzés mezőt kitöltötte, akkor vagy az 1-20. sorokban, vagy a 22 sor "Az önellenőrzési pótlék összege" mezőben kell adatanak lennie. Egyidejűleg nem lehet. (Hibakód=&lt;M211&gt;)</Msg>
         </Message>
         <Message id="164" msgLevel="error">
             <CalcId>18416</CalcId>
@@ -13866,7 +14193,7 @@
         </Message>
         <Message id="169" msgLevel="error">
             <CalcId>135</CalcId>
-            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" :"O"(önellenőrzés), és az "ÖNELLENŐRZÉS" menüpontban  az ismételt önellenőrzés mező nincs jelölve, akkor a 25. sorban az "Az önellenőrzési pótlék összege" mező nem lehet kitöltött  (Hibakód=&lt;M213&gt;)</Msg>
+            <Msg>[ÖNELLENŐRZÉS] Ha az "AZONOSÍTÓ ADATOK" menüpontban a "Bevallás jellege" :"O"(önellenőrzés), és az "ÖNELLENŐRZÉS" menüpontban  az ismételt önellenőrzés mező nincs kitöltve, akkor a 25. sorban az "Az önellenőrzési pótlék összege" mező nem lehet kitöltött  (Hibakód=&lt;M213&gt;)</Msg>
         </Message>
         <Message id="170" msgLevel="error">
             <CalcId>486</CalcId>
@@ -14185,10 +14512,7 @@
         </Message>
         <Message id="193" msgLevel="error">
             <CalcId>18122</CalcId>
-            <CalcId>43</CalcId>
-            <CalcId>18018</CalcId>
-            <CalcId>44</CalcId>
-            <Msg>Jelölje, hogy az egyes menüpontokból hány darab került kitöltésre.  (Hibakód=&lt;M033&gt;)</Msg>
+            <Msg>Ha az "Átvezetési és kiutalási kérelem" menüpontban az "Átvezetési adatok" mezőcsoport kitöltött, akkor a mező értéke 1, egyéb esetben üres. (Hibakód=&lt;M795&gt;)</Msg>
         </Message>
         <Message id="194" msgLevel="error">
             <CalcId>86</CalcId>
@@ -14197,24 +14521,36 @@
             <Msg>[ÖNELLENŐRZÉS] Ha a "A juttatás változása", "Az önellenőrzési pótlék alapja", "Az önellenőrzési pótlék összege" mezők bármelyikében szerepel adat, abban az esetben a 24. sor "A juttatás változása", "Az önellenőrzési pótlék alapja", és "Az önellenőrzési pótlék összge" mezőkben az 1-20-ig terjedő sorok együttes összegének kell szerepelnie. (Hibakód=&lt;M210&gt;)</Msg>
         </Message>
         <Message id="195" msgLevel="error">
+            <CalcId>43</CalcId>
+            <Msg>Ha a "Juttatások bevallása" menüpont kitöltött, akkor a mező értéke 1, egyéb esetben üres. (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="196" msgLevel="error">
+            <CalcId>18018</CalcId>
+            <Msg>Ha a "Faktorálás" menüpontban a "Faktorálási szerződés adatai" mezőcsoport kitöltött, akkor a mező értéke 1, egyéb esetben üres. (Hibakód=&lt;M797&gt;)</Msg>
+        </Message>
+        <Message id="197" msgLevel="error">
+            <CalcId>44</CalcId>
+            <Msg>Ha az "Önellenőrzés" menüpont bármely mezőcsoportja kitöltött, akkor  a mező értéke 1, egyéb esetben üres. (Hibakód=&lt;M796&gt;)</Msg>
+        </Message>
+        <Message id="198" msgLevel="error">
             <CalcId>77</CalcId>
             <Msg>[JUTTATÁSOK BEVALLÁSA] A "Bevallott juttatás összege" mező összegző sorában szereplő ( 21 sor "A bevallott juttatás összege" mezőjében szereplő összegnek) meg kell egyeznie a "A bevallott juttatás összege" mezők együttes összegével. (Hibakód=&lt;M110&gt;)</Msg>
         </Message>
-        <Message id="196" msgLevel="error">
+        <Message id="199" msgLevel="error">
             <CalcId>18120</CalcId>
             <CalcId>116</CalcId>
             <CalcId>18119</CalcId>
             <Msg>Az átvezetési mezőcsoportban az átvezetési és kiutalási kérelem tételeinek összesítése mezőkben az "Új elemként" hozzáadott mezőkben megtalálható adatok összegének kell szerepelnie. (Hibakód=&lt;v113&gt;)</Msg>
         </Message>
-        <Message id="197" msgLevel="error">
+        <Message id="200" msgLevel="error">
             <CalcId>18444</CalcId>
             <Msg>[JUTT] Az NNGYK listában szereplő összeg. (Hibakód=&lt;1050252/M156&gt;)</Msg>
         </Message>
-        <Message id="198" msgLevel="error">
+        <Message id="201" msgLevel="error">
             <CalcId>76</CalcId>
             <Msg>[JUTTATÁSOK BEVALLÁSA] Az adott időszakra vonatkozóan a 26110-es igénylőlapokon igényelt összegnek ( 21.sor "A 26110-es igénylőlapokon igényelt összeg" mezőiben szereplő összesen adatnak) meg kell egyeznie a "A 26110-es igénylőlapokon igényelt összeg" mezők együttes összegével. (Hibakód=&lt;M109&gt;)</Msg>
         </Message>
-        <Message id="199" msgLevel="error">
+        <Message id="202" msgLevel="error">
             <CalcId>439</CalcId>
             <CalcId>439</CalcId>
             <CalcId>439</CalcId>
@@ -14249,7 +14585,7 @@
             <CalcId>441</CalcId>
             <Msg>[ÖNELLENŐRZÉS] [JUTTATÁSOK BEVALLÁSA] A "Támogatásnem kód"-hoz tartozóan töltse ki az adónem nevét (juttatás megnevezését) is. (Hibakód=&lt;M136&gt;)</Msg>
         </Message>
-        <Message id="200" msgLevel="error">
+        <Message id="203" msgLevel="error">
             <CalcId>18108</CalcId>
             <CalcId>18108</CalcId>
             <CalcId>18108</CalcId>
@@ -14276,7 +14612,7 @@
             <CalcId>18108</CalcId>
             <Msg>Az átvezetési mezőcsoportban a terhelendő oldalon az adónem főbizonylati sorszáma és a megadott adónem kódja nem megfelelő. (Hibakód=&lt;v012&gt;)</Msg>
         </Message>
-        <Message id="201" msgLevel="error">
+        <Message id="204" msgLevel="error">
             <CalcId>18135</CalcId>
             <CalcId>18135</CalcId>
             <CalcId>18135</CalcId>
@@ -14303,7 +14639,7 @@
             <CalcId>18135</CalcId>
             <Msg>Az átvezetési mezőcsoportban a terhelendő adónem összege = jóváírandó adónem összege + kiutalandó összeg (Hibakód=&lt;v107&gt;)</Msg>
         </Message>
-        <Message id="202" msgLevel="error">
+        <Message id="205" msgLevel="error">
             <CalcId>18535</CalcId>
             <CalcId>18535</CalcId>
             <CalcId>18535</CalcId>
@@ -14386,7 +14722,7 @@
             <CalcId>18540</CalcId>
             <Msg>[OTR] Az [OTR] lap első négy oszlopának ( a., b., c., és d.) meg kell egyeznie a [JUTT] lap b., e., f., és g, illetve a d) oszlop kitöltése esetén a g)-d) oszlop különbözetének adataival. Az [OTR] lapon a [JUTT] lap adatai csak akkor jelennek meg, ha a [JUTT] lapon a d) oszlop kitöltöttsége esetén a g)-d) &gt;mint nulla, vagy ha a d) oszlop nincs kitöltve, akkor a g) &gt; mint nulla. (Hibakód=&lt;1050161/M787&gt;)</Msg>
         </Message>
-        <Message id="203" msgLevel="warning">
+        <Message id="206" msgLevel="warning">
             <CalcId>100372</CalcId>
             <CalcId>100374</CalcId>
             <CalcId>100376</CalcId>
@@ -14673,21 +15009,7 @@
             <Value>19</Value>
             <Value>20</Value>
         </ValuesList>
-        <ValuesList id="-1093620106" index="7">
-            <List>151=Szociálpolitikai menetdíj-támogatás</List>
-            <List>215=Önellenőrzési pótlék</List>
-            <List>352=Egyedi támogatás</List>
-            <List>361=Szakmai ktgv. fejezeti alsz., Nemzeti agrártámogatások</List>
-            <List>378=Szakmai ktgv. fejezeti alsz., Kisforg. gyógysz. műk. tám.</List>
-            <List>379=Szakmai ktgv. fejezeti alsz., Kisforg. gyógysz. műk. tám.</List>
-            <Value>151</Value>
-            <Value>215</Value>
-            <Value>352</Value>
-            <Value>361</Value>
-            <Value>378</Value>
-            <Value>379</Value>
-        </ValuesList>
-        <ValuesList id="-988746343" index="8">
+        <ValuesList id="-988746343" index="7">
             <List>151=Szociálpolitikai menetdíj-támogatás</List>
             <List>215=Önellenőrzési pótlék</List>
             <List>352=Egyedi támogatás</List>
@@ -14699,19 +15021,7 @@
             <Value>361</Value>
             <Value>379</Value>
         </ValuesList>
-        <ValuesList id="878244521" index="9">
-            <List>151=Fogyaszói árkiegészítés</List>
-            <List>215=Önellenőrzési pótlék</List>
-            <List>352=Egyedi támogatás</List>
-            <List>361=Szakmai ktgv. fejezeti alsz., Nemzeti agrártámogatások</List>
-            <List>379=Szakmai ktgv. fejezeti alsz., Kisforg. gyógysz. műk. tám.</List>
-            <Value>151</Value>
-            <Value>215</Value>
-            <Value>352</Value>
-            <Value>361</Value>
-            <Value>379</Value>
-        </ValuesList>
-        <ValuesList id="968794440" index="10">
+        <ValuesList id="968794440" index="8">
             <List>E=Egyszerűsített</List>
             <List>N=Normál</List>
             <Value>E</Value>
